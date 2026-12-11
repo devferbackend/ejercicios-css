@@ -1,0 +1,25 @@
+.header  {
+  font-family: monospace;
+  background: papayawhip;
+}
+
+.logo {
+  font-size: 48px;
+  font-weight: 900;
+  color: tomato;
+  background: white;
+  padding: 4px 32px;
+}
+
+ul {
+  /* esto quita los puntos (viñetas) de los elementos de la lista */
+  list-style-type: none;
+}
+
+a {
+  font-size: 22px;
+  background: white;
+  padding: 8px;
+  /* esto quita la línea debajo de los enlaces */
+  text-decoration: none;
+}
